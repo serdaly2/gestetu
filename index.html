@@ -3,13 +3,40 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mon application</title>
+    <title>GestÉtu</title>
     <link rel="stylesheet" href="css/style.css">
-    <script type="module" src="js/script.js"></script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#283593">
+    <link rel="apple-touch-icon" href="icons/icon-192.png.png">
+    <script type="module" src="js/app.js"></script>
   </head>
   <body>
-    <header><h1>Mon application</h1></header>
-    <main id="contenu"></main>
-    <nav class="onglets">...</nav>
+    <header class="barre">
+      <h1>GestÉtu</h1>
+      <span id="compteur"></span>
+      <button id="installer" class="secondaire" type="button" hidden>Installer</button>
+    </header>
+    <main>
+      <section id="vue-liste">
+        <h2 tabindex="-1">Étudiants</h2>
+        <input id="recherche" type="search" placeholder="Nom ou matricule..." aria-label="Rechercher">
+        <select id="filtre-filiere" aria-label="Filtrer par filière">
+          <option value="">Toutes les filières</option>
+        </select>
+        <ul id="liste" class="cartes"></ul>
+      </section>
+      <section id="vue-ajout">
+        <h2 tabindex="-1">Nouvel étudiant</h2>
+        <form id="formulaire">
+          <label>Matricule<input name="matricule" required placeholder="GL3-005"></label>
+          <label>Nom<input name="nom" required autocomplete="family-name"></label>
+          <label>Prénom<input name="prenom" required autocomplete="given-name"></label>
+          <label>Filière<select name="filiere"></select></label>
+          <label>Téléphone<input name="telephone" type="tel" placeholder="061234567"></label>
+          <p id="erreur" class="erreur" role="alert"></p>
+          <button type="submit">Enregistrer</button>
+        </form>
+      </section>
+    </main>
   </body>
 </html>
