@@ -1,0 +1,58 @@
+[
+  {
+    "matricule": "GL3-001",
+    "nom": "MOUKOKO",
+    "prenom": "Grâce",
+    "filiere": "GL",
+    "telephone": "06 512 3456"
+  },
+  {
+    "matricule": "GL3-002",
+    "nom": "NGOMA",
+    "prenom": "Christ",
+    "filiere": "GL",
+    "telephone": "05 523 4567"
+  },
+  {
+    "matricule": "GL3-003",
+    "nom": "MAKOSSO",
+    "prenom": "Divine",
+    "filiere": "GL",
+    "telephone": ""
+  },
+  {
+    "matricule": "GL3-004",
+    "nom": "BATCHI",
+    "prenom": "Jordy",
+    "filiere": "GL",
+    "telephone": "06 900 1234"
+  },
+  {
+    "matricule": "RT3-001",
+    "nom": "MASSAMBA",
+    "prenom": "Prince",
+    "filiere": "RT",
+    "telephone": "06 845 1122"
+  },
+  {
+    "matricule": "RT3-002",
+    "nom": "ITOUA",
+    "prenom": "Merveille",
+    "filiere": "RT",
+    "telephone": "04 401 2233"
+  },
+  {
+    "matricule": "IG3-001",
+    "nom": "OKEMBA",
+    "prenom": "Exaucé",
+    "filiere": "IG",
+    "telephone": "06 777 8899"
+  },
+  {
+    "matricule": "IG3-002",
+    "nom": "LOUBAKI",
+    "prenom": "Ornella",
+    "filiere": "IG",
+    "telephone": "05 611 2244"
+  }
+]

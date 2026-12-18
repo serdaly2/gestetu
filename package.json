@@ -1,0 +1,28 @@
+{
+  "name": "gestetu",
+  "version": "1.0.0",
+  "description": "PWA GestÉtu de gestion des étudiants",
+  "main": "sw.js",
+  "scripts": {
+    "test": "node --test tests/etudiants.test.js",
+    "e2e": "playwright test",
+    "api": "json-server --watch serveur/db.json --port 3001"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/serdaly2/gestetu.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/serdaly2/gestetu/issues"
+  },
+  "homepage": "https://github.com/serdaly2/gestetu#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "http-server": "^14.1.1",
+    "json-server": "0.17.4"
+  }
+}

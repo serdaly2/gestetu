@@ -1,0 +1,68 @@
+{
+  "etudiants": [
+    {
+      "id": "GL3-001",
+      "matricule": "GL3-001",
+      "nom": "MOUKOKO",
+      "prenom": "Grâce",
+      "filiere": "GL",
+      "telephone": "06 5123456"
+    },
+    {
+      "id": "GL3-002",
+      "matricule": "GL3-002",
+      "nom": "NGOMA",
+      "prenom": "Christ",
+      "filiere": "GL",
+      "telephone": "05 5234567"
+    },
+    {
+      "id": "GL3-003",
+      "matricule": "GL3-003",
+      "nom": "MAKOSSO",
+      "prenom": "Divine",
+      "filiere": "GL",
+      "telephone": ""
+    },
+    {
+      "id": "GL3-004",
+      "matricule": "GL3-004",
+      "nom": "BATCHI",
+      "prenom": "Jordy",
+      "filiere": "GL",
+      "telephone": "06 9001234"
+    },
+    {
+      "id": "RT3-001",
+      "matricule": "RT3-001",
+      "nom": "MASSAMBA",
+      "prenom": "Prince",
+      "filiere": "RT",
+      "telephone": "06 8451122"
+    },
+    {
+      "id": "RT3-002",
+      "matricule": "RT3-002",
+      "nom": "ITOUA",
+      "prenom": "Merveille",
+      "filiere": "RT",
+      "telephone": "04 401 2233"
+    },
+    {
+      "id": "IG3-001",
+      "matricule": "IG3-001",
+      "nom": "OKEMBA",
+      "prenom": "Exaucé",
+      "filiere": "IG",
+      "telephone": "06 7778899"
+    },
+    {
+      "id": "IG3-002",
+      "matricule": "IG3-002",
+      "nom": "LOUBAKI",
+      "prenom": "Ornella",
+      "filiere": "IG",
+      "telephone": "05 6112244"
+    }
+  ]
+}
